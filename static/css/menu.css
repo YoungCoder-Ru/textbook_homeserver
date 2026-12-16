@@ -59,6 +59,10 @@
 	display: none;
 }
 
+.mainMenu__logo img {
+	height: 78px;
+}
+
 .mainMenu__link {
 	padding: 8px;
 	display: block;
